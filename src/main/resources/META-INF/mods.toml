@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="necksnap"
+version="1.5.0"
+displayName="Neck Snap Takedown"
+description="Sneak up behind a mob or player and take it down with an animated neck snap."
